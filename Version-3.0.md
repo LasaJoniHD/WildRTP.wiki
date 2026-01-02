@@ -23,7 +23,7 @@ Version 3.0 marks a significant milestone, featuring a **complete rewrite** of t
 | `wildrtp.movetimer.bypass` | Bypass the movement waiting timer. | False |
 | `wildrtp.reload` | Allows reloading the configuration files. | Op |
 | `wildrtp.custom` | Allows access to the `/customrtp` command. | Op |
-| `wildrtp.updates` | Receive update notifications when running commands (if enabled). | Op |
+| `wildrtp.updates` | Allows access to the `/wild reload` command. | Op |
 
 ---
 
