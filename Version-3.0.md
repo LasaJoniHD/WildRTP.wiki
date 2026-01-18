@@ -21,7 +21,7 @@ Version 3.0 marks a significant milestone, featuring a **complete rewrite** of t
 | `wildrtp.rtp` | Allows the user to run the `/wild` command. | **True** |
 | `wildrtp.cooldown.bypass` | Bypass the teleport cooldown. | Op |
 | `wildrtp.movetimer.bypass` | Bypass the movement waiting timer. | Op |
-| `wildrtp.reload` | Allows access to the `/wild reload | Op |
+| `wildrtp.reload` | Allows access to the `/wild reload` | Op |
 | `wildrtp.custom` | Allows access to the `/customrtp` command. | Op |
 | `wildrtp.updates` | `Allows access to the `/wild updates command. | Op |
 
