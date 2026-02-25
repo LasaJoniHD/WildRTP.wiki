@@ -34,6 +34,7 @@ These placeholders return the current status of the player regarding cooldowns a
 | :--- | :--- | :--- |
 | `%wildrtp_player_is_cooldown%` | Checks if the player is currently on cooldown. | `true` / `false` |
 | `%wildrtp_player_is_movetimer%` | Checks if the player is currently inside a movement timer. | `true` / `false` |
+| `%wildrtp_player_cooldown_time%` | | `10` / `9` / `...` |
 
 ### World Configuration
 These placeholders display configuration values for specific worlds.  
