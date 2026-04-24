@@ -26,6 +26,7 @@ These placeholders are handled internally by the plugin and do not require any a
 
 ## External Placeholders (PlaceholderAPI)
 To use these placeholders, you must have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) installed.
+**Note:** Replace `<world>` with the actual world name (e.g., `world_nether`).
 
 ### Player Status
 These placeholders return the current status of the player regarding cooldowns and teleportation timers.
@@ -34,11 +35,11 @@ These placeholders return the current status of the player regarding cooldowns a
 | :--- | :--- | :--- |
 | `%wildrtp_player_is_cooldown%` | Checks if the player is currently on cooldown. | `true` / `false` |
 | `%wildrtp_player_is_movetimer%` | Checks if the player is currently inside a movement timer. | `true` / `false` |
-| `%wildrtp_player_cooldown_time%` | | `10` / `9` / `...` |
+| `%wildrtp_player_cooldown_time%` | Remaining cooldown time for a player in his current world. | `10` / `9` / `...` |
+| `%wildrtp_player_cooldown_<world>%` | Remaining cooldown time for a player in a world (per world cooldowns). | `10` / `9` / `...` |
 
 ### World Configuration
 These placeholders display configuration values for specific worlds.  
-**Note:** Replace `<world>` with the actual world name (e.g., `world_nether`).
 
 | Placeholder | Description | Output Example |
 | :--- | :--- | :--- |
@@ -48,6 +49,8 @@ These placeholders display configuration values for specific worlds.
 | `%wildrtp_world_center_z_<world>%` | The **Z coordinate** of the center point. | `0` |
 | `%wildrtp_world_shape_<world>%` | The generation shape (e.g., CIRCLE or SQUARE). | `CIRCLE` |
 | `%wildrtp_world_tp_in_other_world_<world>%` | Returns the target world name or `false`. | `world_nether` |
+| `%wildrtp_world_cooldown_time_<world>%` | Returns the cooldown time of the world. | `30` |
+| `%wildrtp_world_movetimer_time_<world>%` | Returns the movetimer time of the world. | `5` |
 
 ### Examples
 *   `%wildrtp_world_max_world_nether%` &rarr; Returns the max radius for the nether.
