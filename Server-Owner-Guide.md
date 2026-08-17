@@ -373,7 +373,7 @@ Use any valid Bukkit `Sound` enum.
 
 ## Automatic RTP
 
-WildRTP can automatically teleport players without them having to run `/wild`.
+WildRTP can automatically teleport players.
 
 ```yaml
 auto-rtp:
@@ -422,7 +422,7 @@ set-spawnpoint: false
 
 WildRTP can be extended with the separate **WildRTP GUI** addon.
 
-[[WildRTP GUI on Modrinth](https://modrinth.com/plugin/wildrtp-gui)](https://modrinth.com/plugin/wildrtp-gui)
+[WildRTP GUI on Modrinth](https://modrinth.com/plugin/wildrtp-gui)
 
 The addon provides a graphical interface for RTP functionality without changing the core WildRTP plugin.
 
@@ -481,16 +481,14 @@ WildRTP currently supports:
 | Towny            | ✅       |
 | Residence        | ✅       |
 | GriefDefender    | ✅       |
-| GriefPrevention  | 🔜      |
-| Lands            | 🔜      |
-| Vault            | 🔜      |
+| GriefPrevention  | ✅       |
+| Lands            | ✅       |
+| Vault            | ✅       |
 
 ---
 
 ## bStats
 
 WildRTP publishes anonymous usage statistics through bStats.
-
-[[View WildRTP statistics on bStats](https://bstats.org/plugin/bukkit/WildRTP/17799)](https://bstats.org/plugin/bukkit/WildRTP/17799)
 
 ![WildRTP bStats](https://bstats.org/signatures/bukkit/wildrtp.svg)
