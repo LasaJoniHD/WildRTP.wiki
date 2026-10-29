@@ -400,6 +400,8 @@ tp-in-other-world: survival
 
 The RTP search will then take place in that world.
 
+Please note that the world you are rtping from must not be disabled. See the blacklist/whitelist feature.
+
 ---
 
 ## Spawn Point
