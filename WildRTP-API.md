@@ -1,5 +1,3 @@
-# WildRTP API
-
 With the WildRTP API, your plugin can start random teleports and decide which locations are allowed. Teleports started through the API use the server's WildRTP settings, safety checks, claim hooks, location cache, cooldown and payments.
 
 | Method | Description |
