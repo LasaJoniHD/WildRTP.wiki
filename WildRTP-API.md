@@ -11,41 +11,6 @@ With the WildRTP API, your plugin can start random teleports and decide which lo
 | [`unregisterLocationFilters(plugin)`](#location-filters) | Removes all filters of your plugin. |
 
 All methods are static methods of `joni.wildrtp.api.WildRTPApi`.
-
----
-
-## Setup
-
-### Gradle
-
-```groovy
-repositories {
-    maven { url = 'https://api.modrinth.com/maven' }
-}
-
-dependencies {
-    compileOnly 'maven.modrinth:wildrtp:4.2'
-}
-```
-
-### Maven
-
-```xml
-<repository>
-    <id>modrinth</id>
-    <url>https://api.modrinth.com/maven</url>
-</repository>
-```
-
-```xml
-<dependency>
-    <groupId>maven.modrinth</groupId>
-    <artifactId>wildrtp</artifactId>
-    <version>4.2</version>
-    <scope>provided</scope>
-</dependency>
-```
-
 Do not shade WildRTP into your plugin. WildRTP needs Java 17 or newer.
 
 ### plugin.yml
